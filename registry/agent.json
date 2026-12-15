@@ -1,0 +1,16 @@
+{
+  "id": "freehand",
+  "name": "Freehand",
+  "version": "0.1.0",
+  "description": "Full-featured ACP v1 server for Microsoft FreeHand with model/effort selectors, session management, and cross-platform Windows/macOS/Linux support.",
+  "repository": "https://github.com/ClickPM/freehand-acp",
+  "license": "MIT",
+  "authors": ["ClickPM"],
+  "icon": "./icon.svg",
+  "distribution": {
+    "uvx": {
+      "package": "git+https://github.com/ClickPM/freehand-acp.git",
+      "args": ["serve"]
+    }
+  }
+}

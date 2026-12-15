@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "freehand-acp"
+version = "0.1.0"
+description = "Full-featured Agent Client Protocol (ACP v1) server and T3 Code provider adapter for Microsoft FreeHand."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "ClickPM" }]
+requires-python = ">=3.10"
+keywords = ["acp", "agent-client-protocol", "freehand", "t3-code", "zed", "ai-agent"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+]
+dependencies = [
+    "freehand-ai>=0.1.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/ClickPM/freehand-acp"
+Repository = "https://github.com/ClickPM/freehand-acp"
+Issues = "https://github.com/ClickPM/freehand-acp/issues"
+
+[project.scripts]
+freehand-acp = "freehand_acp.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/freehand_acp"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
