@@ -93,7 +93,11 @@ def t3_theme_logo_css(
         f':root{{--freehand-logo:url("data:image/svg+xml;base64,{ICON_SVG_BASE64}")}}'
         f"{picker_sel},{accent_sel}"
         "{background:var(--freehand-logo) center/contain no-repeat!important;"
-        "background-color:transparent!important}"
+        "background-color:transparent!important;"
+        "color:transparent!important;"
+        "border-color:transparent!important;"
+        "box-shadow:none!important;"
+        "font-size:0!important}"
         f"{picker_child_sel},{accent_child_sel}"
         "{display:none!important}"
         f"{accent_label_sel}"
